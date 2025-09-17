@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.masterckaya.менеджер_window">
+   <children>
+      <AnchorPane prefHeight="51.0" prefWidth="600.0" style="-fx-background-color: SaddleBrown;">
+         <children>
+            <Label layoutX="187.0" layoutY="12.0" text="Ломбард">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <Label layoutX="143.0" layoutY="78.0" text="добро пожаловать ,менеджер!">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="kol" layoutX="245.0" layoutY="142.0" mnemonicParsing="false" onAction="#kol" text="кольца" />
+      <Button fx:id="pol" layoutX="245.0" layoutY="188.0" mnemonicParsing="false" onAction="#pol" text="пользователи " />
+      <Button fx:id="avtoriz" layoutX="29.0" layoutY="338.0" mnemonicParsing="false" onAction="#avtoriz" text="авторизация " />
+      <Button fx:id="vix" layoutX="503.0" layoutY="345.0" mnemonicParsing="false" onAction="#vix" text="выход" />
+      <Button fx:id="razrab" layoutX="182.0" layoutY="338.0" mnemonicParsing="false" onAction="#razrab" text="разработчик " />
+   </children>
+</AnchorPane>

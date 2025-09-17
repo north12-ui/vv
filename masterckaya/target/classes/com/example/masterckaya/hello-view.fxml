@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.masterckaya.HelloController">
+   <children>
+      <AnchorPane prefHeight="74.0" prefWidth="600.0" style="-fx-background-color: SaddleBrown;">
+         <children>
+            <Label layoutX="231.0" layoutY="24.0" prefHeight="27.0" prefWidth="187.0" text="Ломбард">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="196.0" layoutY="82.0" prefHeight="44.0" prefWidth="147.0" style="-fx-background-color: Sienna;">
+         <children>
+            <Label layoutX="20.0" layoutY="9.0" text="Авторизация">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <TextField fx:id="logn" layoutX="195.0" layoutY="151.0" promptText="логин" />
+      <ComboBox fx:id="dolgnost" layoutX="294.0" layoutY="228.0" prefWidth="150.0" promptText="должность" />
+      <Button fx:id="vxod" layoutX="195.0" layoutY="253.0" mnemonicParsing="false" onAction="#vxod" text="войти" />
+      <TextField fx:id="parolik" layoutX="195.0" layoutY="188.0" promptText="пароль" />
+      <Button fx:id="zareg" layoutX="195.0" layoutY="297.0" mnemonicParsing="false" onAction="#zareg" text="зарегистрироваться" />
+      <Button fx:id="proga" layoutX="36.0" layoutY="339.0" mnemonicParsing="false" onAction="#proga" text="о программе" />
+      <Button fx:id="razrab" layoutX="159.0" layoutY="339.0" mnemonicParsing="false" onAction="#razrab" text="о разработчике" />
+      <Button fx:id="vixod" layoutX="509.0" layoutY="339.0" mnemonicParsing="false" onAction="#vixod" text="выход" />
+      <CheckBox fx:id="vis" layoutX="369.0" layoutY="155.0" mnemonicParsing="false" onAction="#visibl" text="показать пароль" />
+   </children>
+</AnchorPane>

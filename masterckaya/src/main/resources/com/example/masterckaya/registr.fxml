@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.masterckaya.Registr">
+   <children>
+      <AnchorPane prefHeight="69.0" prefWidth="600.0" style="-fx-background-color: SaddleBrown;">
+         <children>
+            <Label layoutX="182.0" layoutY="21.0" text="Ломбард">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="178.0" layoutY="86.0" prefHeight="46.0" prefWidth="200.0" style="-fx-background-color: Sienna;">
+         <children>
+            <Label layoutX="38.0" layoutY="10.0" text="Регистрация">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <TextField fx:id="login" layoutX="204.0" layoutY="160.0" promptText="логин" />
+      <TextField fx:id="parolik" layoutX="204.0" layoutY="200.0" promptText="пароль" />
+      <CheckBox fx:id="vis" layoutX="399.0" layoutY="177.0" mnemonicParsing="false" onAction="#visibl" text="показать пароль " />
+      <ComboBox fx:id="dolgnost" layoutX="210.0" layoutY="242.0" prefWidth="150.0" promptText="должность " />
+      <Button fx:id="zareg" layoutX="118.0" layoutY="300.0" mnemonicParsing="false" onAction="#zareg" text="зарегистрироваться " />
+      <Button fx:id="akk" layoutX="210.0" layoutY="338.0" mnemonicParsing="false" onAction="#akk" text="есть аккаунт?" />
+   </children>
+</AnchorPane>
